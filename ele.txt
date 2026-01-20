@@ -1,4 +1,4 @@
 elelelelel{
 	elel = ele;
-	lel = el;
+	lel = eleele;
 }
