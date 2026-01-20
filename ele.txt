@@ -1,0 +1,4 @@
+elelelelel{
+	elel = ele;
+	lel = el;
+}
